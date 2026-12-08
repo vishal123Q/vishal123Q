@@ -1,10 +1,10 @@
-![Introduction: vishal123Q — Explore, Build, Learn](./assets/hero.svg?v=1)
+![Introduction: vishal123Q — Explore, Build, Learn](./hero.svg)
 
-![About and repository themes](./assets/about-life.svg?v=1)
+![About and repository themes](./about-life.svg)
 
-![Repository languages and tools](./assets/stack.svg?v=1)
+![Repository languages and tools](./stack.svg)
 
-![GitHub snapshot as of December 8, 2026](./assets/id-dashboard.svg?v=1)
+![GitHub snapshot as of December 8, 2026](./id-dashboard.svg)
 
 ## Featured repositories
 
@@ -17,7 +17,7 @@
 | [nekopack](https://github.com/vishal123Q/nekopack) | Shell-language repository. | Shell | Fork |
 | [SSH4Me](https://github.com/vishal123Q/SSH4Me) | Docker-based remote access development environment project. | Dockerfile | Fork |
 
-![Connect through GitHub](./assets/connect.svg?v=1)
+![Connect through GitHub](./connect.svg)
 
 [GitHub profile](https://github.com/vishal123Q) · [All repositories](https://github.com/vishal123Q?tab=repositories)
 
